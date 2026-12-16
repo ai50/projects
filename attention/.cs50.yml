@@ -1,8 +1,7 @@
 check50:
   files: &check50_files
     - !exclude "*"
-    - !include "*.py"
-    - !include "*.md"
+    - !include "analysis.md"
     - !require mask.py
 
 submit50:
